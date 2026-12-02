@@ -1,0 +1,11 @@
+package br.edu.ifsp.scl.sc3035018.estudosp2.model.database
+
+import androidx.room.Database
+import androidx.room.RoomDatabase
+import br.edu.ifsp.scl.sc3035018.estudosp2.model.dao.BookDao
+import br.edu.ifsp.scl.sc3035018.estudosp2.model.entity.Book
+
+@Database(entities = [Book::class], version = 1)
+abstract class BookDatabase: RoomDatabase() {
+    abstract fun bookDao(): BookDao
+}
